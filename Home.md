@@ -7,8 +7,16 @@
 
 ## List of Faucets in Emmon Group of Faucets
 
-1. Emmon Faucet. http://emmonfaucet.ga
+1.  [Emmon Faucet](http://emmonfaucet.ga) http://emmonfaucet.ga
 
-2. Emmon Adult Faucet. http://emmonnigerianfaucet.tk
+2. [Emmon Nigerian Facet](http://emmonnigerianfaucet.tk) http://emmonnigerianfaucet.tk
 
-3. Emmon Nigerian Faucet. http://emmonadultfaucet.tk
+3. [Emmon Adult Faucet](http://emmonadultfaucet.tk) http://emmonadultfaucet.tk
+
+
+## How to Earn/ Claim Bitcoins from Emmon Faucet
+1. Insert your registered faucethub wallet in the space provided
+2. Click on the reCaptcha and solve media and complete the task
+3. Click on the login button
+4. On the Captcha page click on the similar font style then click on the claim button 
+
