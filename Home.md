@@ -7,7 +7,7 @@
 
 ## List of Faucets in Emmon Group of Faucets
 
-1.  [Emmon Faucet](http://emmonfaucet.ga) http://emmonfaucet.ga
+1.  [Bitcoinisok Faucet](https://bitcoinisok.com) https://bitcoinisok.com
 
 2. [Emmon Nigerian Facet](http://emmonnigerianfaucet.tk) http://emmonnigerianfaucet.tk
 
